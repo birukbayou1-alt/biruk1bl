@@ -1,2 +1,6 @@
-# biruk1bl
-the sun project
+index.html
+saturn.html
+style.css
+images/ (folder with pictures)
+README.md
+
